@@ -17,25 +17,37 @@
 
 只有一个，就这个了
 
-![4](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-10-43.354Z.png)
+![4](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-48-15.217Z.png)
 
-[图四](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-10-43.354Z.png)
+[图四](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-48-15.217Z.png)
 
-![5](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-12-31.793Z.png)
+点进“PeopleList”文件夹
 
-[图五](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-12-31.793Z.png)
+![5](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-49-00.148Z.png)
 
-![6](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-14-11.825Z.png)
+[图五](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-49-00.148Z.png)
 
-[图六](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-14-11.825Z.png)
+点“create new file”
 
-![7](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-14-42.280Z.png)
+![6](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-50-28.264Z.png)
 
-[图七](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-14-42.280Z.png)
+[图六](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-50-28.264Z.png)
 
-![8](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-15-30.119Z.png)
+文件名为ID，不要输昵称，昵称会变，请输ID。文件内容可以为空，不为空也没啥问题但是没卵用（）
 
-[图八](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T05-15-30.119Z.png)
+接着输“Propose new file”
+
+![7](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-51-30.907Z.png)
+
+[图七](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-51-30.907Z.png)
+
+Create new pull request
+
+![8](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-51-49.677Z.png)
+
+[图八](https://cdn.jsdelivr.net/gh/lixiang810/listofnobar/wiki-image/火狐截图_2020-04-05T12-51-49.677Z.png)
+
+Create new pull request
 
 图片加载失败请翻墙或者点蓝色文字进链接查看（屑颜）
 
